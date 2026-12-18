@@ -13,6 +13,12 @@ Pour recevoir nos bulletins directement dans votre boîte de réception, remplis
 
 ---
 
+## Notes techniques
+
+- [Bulletin Prochaine Génération 1](https://doi.org/10.4095/st000264)
+
+---
+
 ## Vidéos
 *Si vous rencontrez des problèmes avec un lecteur vidéo, essayez d'actualiser cette page. Si le problème persiste, cliquez sur « Regarder la vidéo sur YouTube » dans l'espace du lecteur.*  
 

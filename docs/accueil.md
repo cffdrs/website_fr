@@ -20,6 +20,9 @@ Pour ceux qui ne connaissent pas la MCEDIF ou pour obtenir des informations offi
 
 ## Annonces
 
+### Decembre 2026
+Le Groupe de travail sur les dangers d’incendie du SCF a créé une nouvelle <a href="../ressources/#notes-techniques" target="_self">série de notes techniques</a> intitulée *Bulletin prochaine génération*. [La première note technique](https://doi.org/10.4095/st000264) donne un aperçu de la Méthode de l’IFM de prochaine génération (IFM2025).
+
 ### Septembre 2026
 Une mise à jour mineure du code a été publiée. Elle comprend des modifications à la licence de la méthode IFM2025, plusieurs changements aux noms de fonctions et diverses corrections de bogues. Consultez le [journal des modifications](https://github.com/nrcan-cfs-fire/cffdrs-ng/blob/main/CHANGELOG.md#2026-08-13) (en anglais) pour en savoir plus.
 
